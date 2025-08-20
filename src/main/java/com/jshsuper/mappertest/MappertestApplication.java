@@ -22,7 +22,7 @@ public class MappertestApplication {
 	}
 
 	public void exe() {
-		System.out.println("exe start.....");
+		System.out.println("exe start.........");
 		System.out.println(um.findById(1));
 		System.out.println(um.findById(2));
 
